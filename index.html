@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Novelinha AI — Estúdio de novelinhas de 1 minuto</title>
+<meta name="description" content="Estúdio gratuito para criar novelinhas de 1 minuto para TikTok: roteiro em cenas, personagens fixos, prompts de vídeo, falas, legendas e checklist de postagem.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topo">
+  <h1>🎬 Novelinha AI</h1>
+  <p>Estúdio gratuito para criar novelinhas de <strong>1 minuto</strong> para o TikTok e monetizar com retenção: gancho nos 3 primeiros segundos, virada no meio e corte no clímax pedindo a parte 2.</p>
+</header>
+
+<main>
+  <section class="card">
+    <h2>1. Escolha o tema do episódio</h2>
+    <div class="temas" id="temas"></div>
+    <label>Título do episódio
+      <input id="titulo" type="text" placeholder="Ex.: O celular vibrou">
+    </label>
+    <label>Parte
+      <select id="parte">
+        <option>Parte 1</option><option>Parte 2</option><option>Parte 3</option>
+        <option>Parte 4</option><option>Parte 5</option><option>Final</option>
+      </select>
+    </label>
+  </section>
+
+  <section class="card">
+    <h2>2. Personagens fixos</h2>
+    <p class="ajuda">A descrição travada faz a personagem sair igual em todas as cenas. Edite uma vez e reutilize em todos os episódios.</p>
+    <label>Protagonista
+      <textarea id="protagonista" rows="3">Mulher brasileira de 28 anos, cabelo loiro ondulado na altura dos ombros, olhos castanhos, maquiagem leve, top rosa e calça pantalona preta de cintura alta.</textarea>
+    </label>
+    <label>Segundo personagem (opcional)
+      <textarea id="segundo" rows="2" placeholder="Ex.: Homem de 32 anos, barba curta, camisa social azul. Deixe vazio para episódios só com a protagonista."></textarea>
+    </label>
+    <label>Cenário principal
+      <input id="cenario" type="text" value="Apartamento pequeno e aconchegante, sala com sofá cinza, luz quente de fim de tarde">
+    </label>
+  </section>
+
+  <section class="card">
+    <h2>3. Gere o episódio</h2>
+    <button id="gerar" class="principal">Gerar roteiro de 1 minuto</button>
+    <button id="surpresa">Tema surpresa</button>
+    <div id="resultado"></div>
+  </section>
+
+  <section class="card">
+    <h2>4. Checklist de montagem e postagem</h2>
+    <ul class="check" id="checklist"></ul>
+  </section>
+
+  <section class="card">
+    <h2>Meus episódios salvos</h2>
+    <div id="salvos"><p class="ajuda">Nenhum episódio salvo ainda. Gere um roteiro e clique em salvar.</p></div>
+  </section>
+</main>
+
+<footer>
+  <p>Novelinha AI — feito para criadores. Gere as cenas no seu gerador de vídeo favorito, junte as partes no CapCut ou no TikTok e poste em sequência.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
